@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/sqlite/*.db
+data/vector_index/
+data/originals/*
+!data/originals/.gitkeep
+
+# build / local data
+frontend/dist/
+frontend/node_modules/
+.env
+.venv/
+__pycache__/
+*.pyc
